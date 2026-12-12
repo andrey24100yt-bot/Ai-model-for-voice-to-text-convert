@@ -1,0 +1,33 @@
+﻿clip_id,wav_path,speaker_id,card_id,category,split,transcript_manual
+V04-new-A1,audio/V04-new-A1.wav,S01,V04-new-A1,new,train,"Здравствуйте, нам нужен номер на двоих на эти выходные. Можно что-нибудь подобрать?"
+V04-new-A2,audio/V04-new-A2.wav,S01,V04-new-A2,new,train,"Подскажите, есть ли у вас свободный номер, куда можно поставить детскую кроватку? Мы едем с малышом."
+V04-new-A3,audio/V04-new-A3.wav,S01,V04-new-A3,new,train,"Хотим забронировать два номера, желательно рядом друг с другом. Это возможно?"
+V04-new-A4,audio/V04-new-A4.wav,S01,V04-new-A4,new,train,"Нам нужен номер с доступным входом, чтобы можно было заехать с коляской. Есть такой?"
+V04-new-B1,audio/V04-new-B1.wav,S03,V04-new-B1,new,test,Нам нужны три одноместных номера на одну ночь для группы. Есть свободные?
+V04-new-B2,audio/V04-new-B2.wav,S03,V04-new-B2,new,test,"Ищем гостиницу, где можно остановиться с собакой. У вас есть такой номер?"
+V04-new-B3,audio/V04-new-B3.wav,S03,V04-new-B3,new,test,"Хотим забронировать номер с кухней на неделю. Можно узнать, что есть?"
+V04-new-B4,audio/V04-new-B4.wav,S03,V04-new-B4,new,test,"Перед бронированием хотелось бы узнать, какие у вас есть свободные семейные номера."
+V04-change-A1,audio/V04-change-A1.wav,S01,V04-change-A1,change,train,"У нас уже есть бронь, хотим продлить её ещё на сутки. Можно так сделать?"
+V04-change-A2,audio/V04-change-A2.wav,S01,V04-change-A2,change,train,"В нашей брони неправильно записано имя гостя, нужно исправить. Куда вам прислать правильные данные?"
+V04-change-A3,audio/V04-change-A3.wav,S01,V04-change-A3,change,train,"Мы бронировали номер на одного, но с нами поедет ещё один человек. Можно добавить второго гостя?"
+V04-change-A4,audio/V04-change-A4.wav,S01,V04-change-A4,change,train,"У нас подтверждённое проживание, но планы изменились — можно перенести всё на неделю позже?"
+V04-change-B1,audio/V04-change-B1.wav,S03,V04-change-B1,change,test,"У нас есть бронь, но нужно сократить её на одну ночь. Можно переоформить?"
+V04-change-B2,audio/V04-change-B2.wav,S03,V04-change-B2,change,test,"Мы бронировали одноместный номер, можно поменять его на двухместный?"
+V04-change-B3,audio/V04-change-B3.wav,S03,V04-change-B3,change,test,Можно добавить завтрак к нашей текущей брони? Сколько это будет стоить?
+V04-change-B4,audio/V04-change-B4.wav,S03,V04-change-B4,change,test,"В оформленной заявке у нас два номера, а нужно три. Можно поменять количество?"
+V04-cancel-A1,audio/V04-cancel-A1.wav,S01,V04-cancel-A1,cancel,train,"Поездка сорвалась, поэтому бронь нужно отменить. Что для этого нужно сделать?"
+V04-cancel-A2,audio/V04-cancel-A2.wav,S02,V04-cancel-A2,cancel,train,"Подскажите, до какого числа можно отменить бронь бесплатно? Хочу проверить срок."
+V04-cancel-A3,audio/V04-cancel-A3.wav,S02,V04-cancel-A3,cancel,train,"Мы отказались от проживания, но деньги так и не вернулись. Можете проверить, что с возвратом?"
+V04-cancel-A4,audio/V04-cancel-A4.wav,S02,V04-cancel-A4,cancel,train,"Я случайно создал две одинаковые брони. Одну нужно аннулировать, оставить только одну."
+V04-cancel-B1,audio/V04-cancel-B1.wav,S02,V04-cancel-B1,cancel,test,"У нас отменили рейс, поэтому хотим отказаться от номера. Можно отменить бронь?"
+V04-cancel-B2,audio/V04-cancel-B2.wav,S02,V04-cancel-B2,cancel,test,"Подтвердите, пожалуйста, что бронь аннулирована. Можно прислать подтверждение на почту?"
+V04-cancel-B3,audio/V04-cancel-B3.wav,S02,V04-cancel-B3,cancel,test,"Если мы откажемся сегодня, деньги удержат? Хотим понять, какие будут потери."
+V04-cancel-B4,audio/V04-cancel-B4.wav,S02,V04-cancel-B4,cancel,test,Мы отменили поездку и хотели бы вернуть внесённый аванс. Как это оформить?
+V04-arrival-A1,audio/V04-arrival-A1.wav,S02,V04-arrival-A1,arrival,train,"Мы приедем ночью, уже после полуночи. Как нам попасть в номер — кто встретит или где взять ключ?"
+V04-arrival-A2,audio/V04-arrival-A2.wav,S02,V04-arrival-A2,arrival,train,"Подскажите, во сколько утром нужно освободить номер? Хотим спланировать выезд."
+V04-arrival-A3,audio/V04-arrival-A3.wav,S02,V04-arrival-A3,arrival,train,Какой документ нужно показать при заселении? Достаточно паспорта?
+V04-arrival-A4,audio/V04-arrival-A4.wav,S02,V04-arrival-A4,arrival,train,Мы приедем раньше заселения — можно где-то оставить багаж на это время?
+V04-arrival-B1,audio/V04-arrival-B1.wav,S02,V04-arrival-B1,arrival,test,"Мы приезжаем утром, можно ли получить ключи до полудня? Или заселение строго после определённого времени?"
+V04-arrival-B2,audio/V04-arrival-B2.wav,S02,V04-arrival-B2,arrival,test,"Мы уже выехали из номера, но чемодан нужно оставить ещё на пару часов. Можно так сделать?"
+V04-arrival-B3,audio/V04-arrival-B3.wav,S02,V04-arrival-B3,arrival,test,"Подскажите, где находится стойка регистрации у второго входа? Мы подъедем как раз с той стороны."
+V04-arrival-B4,audio/V04-arrival-B4.wav,S02,V04-arrival-B4,arrival,test,"Мы уезжаем очень рано, можно узнать, куда сдать ключи при раннем выезде? Стойка регистрации в это время будет работать?"
